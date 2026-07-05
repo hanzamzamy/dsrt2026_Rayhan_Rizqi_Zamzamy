@@ -1,0 +1,759 @@
+timestamp 1783235958
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use xor_6t_layout2 XNOR1 1 0 8232 0 1 -770
+use xor_6t_layout2 xor_6t_layout2_3 1 0 -408 0 1 -6590
+use xor_6t_layout2 xor_6t_layout2_5 1 0 4112 0 1 -3840
+use xor_6t_layout2 xor_6t_layout2_2 1 0 -424 0 1 -3762
+use xor_6t_layout2 xor_6t_layout2_1 1 0 -420 0 1 -944
+use xor_6t_layout2 xor_6t_layout2_4 1 0 4216 0 1 1910
+use xor_6t_layout2 xor_6t_layout2_0 1 0 -432 0 1 1916
+parameters sky130_fd_pr__nfet_01v8 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters sky130_fd_pr__pfet_01v8 l=l w=w a1=as p1=ps a2=ad p2=pd
+port "G" 12 13769 -1841 13769 -1841 pc
+port "D" 10 13713 -1095 13713 -1095 pdc
+port "D" 10 13725 -1996 13725 -1996 ndc
+port "G" 12 13757 -831 13757 -831 pc
+port "B" 9 13757 -1461 13757 -1461 nsc
+port "S" 11 13801 -1095 13801 -1095 pdc
+port "B" 9 13769 -2253 13769 -2253 psc
+port "S" 11 13813 -1996 13813 -1996 ndc
+node "m1_3686_n8486#" 1 11549.4 3686 -8486 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2223396 9952 0 0 0 0 0 0 0 0 0 0
+node "m1_4230_n7450#" 1 1712.28 4230 -7450 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 841872 6704 0 0 0 0 0 0 0 0 0 0
+node "m1_8256_n5788#" 1 9531.12 8256 -5788 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1823728 9356 0 0 0 0 0 0 0 0 0 0
+node "m1_4226_n4654#" 0 455.985 4226 -4654 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 187960 1988 0 0 0 0 0 0 0 0 0 0
+node "m1_3688_n3420#" 1 3505.33 3688 -3420 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2163260 10304 0 0 0 0 0 0 0 0 0 0
+node "m1_8574_n2206#" 1 1896.55 8574 -2206 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1123004 7008 0 0 0 0 0 0 0 0 0 0
+node "m1_8558_n1402#" 1 1614.58 8558 -1402 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 901120 5824 0 0 0 0 0 0 0 0 0 0
+node "m1_3738_n2842#" 1 11450.2 3738 -2842 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2225160 10060 0 0 0 0 0 0 0 0 0 0
+node "m1_4292_n1864#" 1 1849.36 4292 -1864 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 909300 6972 0 0 0 0 0 0 0 0 0 0
+node "m1_4264_1100#" 0 342.747 4264 1100 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 102144 1536 0 0 0 0 0 0 0 0 0 0
+node "m1_8232_2310#" 1 2468.19 8232 2310 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1609920 8220 0 0 0 0 0 0 0 0 0 0
+node "m1_3702_2218#" 1 3216.42 3702 2218 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2096700 9664 0 0 0 0 0 0 0 0 0 0
+node "m1_n686_n6214#" 3 11523.2 -686 -6214 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5383120 25080 0 0 0 0 0 0 0 0 0 0
+node "G" 676 1454.36 13769 -1841 pc 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16032 956 0 0 4488 400 38804 1292 47076 1168 48288 1192 166540 3956 0 0 0 0
+node "D" 2037 1278.07 13725 -1996 ndc 0 0 0 0 0 0 0 0 11600 516 23200 916 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 20944 1368 277104 7048 0 0 0 0 0 0 0 0 0 0
+node "G" 1023 142.099 13757 -831 pc 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 22572 1392 0 0 4488 400 12032 624 8072 372 10872 428 0 0 0 0 0 0
+node "B" 11326 3239.29 13757 -1461 nsc 0 0 0 0 353636 2520 0 0 71264 4192 23200 916 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 110564 5728 947776 7848 0 0 0 0 0 0 0 0 0 0
+equiv "B" "S"
+substrate "B" 0 0 13769 -2253 psc 0 0 0 0 0 0 0 0 11600 516 56440 3320 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 74852 4128 807280 16308 17547472 106320 0 0 0 0 0 0 0 0
+equiv "B" "S"
+equiv "B" "GND"
+cap "m1_4264_1100#" "m1_3702_2218#" 23.082
+cap "m1_4230_n7450#" "m1_3688_n3420#" 1.10979
+cap "B" "G" 440.437
+cap "m1_8574_n2206#" "m1_8558_n1402#" 58.6667
+cap "G" "G" 79.1263
+cap "m1_3738_n2842#" "m1_3688_n3420#" 518.545
+cap "m1_4226_n4654#" "m1_3688_n3420#" 29.5
+cap "m1_4264_1100#" "m1_4292_n1864#" 9.56522
+cap "D" "B" 724.483
+cap "m1_8574_n2206#" "m1_3688_n3420#" 67.4474
+cap "D" "G" 253.211
+cap "m1_8574_n2206#" "m1_8256_n5788#" 408.673
+cap "m1_8232_2310#" "m1_8558_n1402#" 211.048
+cap "m1_4292_n1864#" "m1_3738_n2842#" 349.276
+cap "m1_4292_n1864#" "m1_3702_2218#" 7.66407
+cap "B" "G" 75.962
+cap "m1_3686_n8486#" "m1_4230_n7450#" 314.692
+cap "m1_8232_2310#" "m1_3702_2218#" 77.0495
+cap "D" "G" 126.739
+cap "m1_4230_n7450#" "m1_4226_n4654#" 44.6929
+device msubckt sky130_fd_pr__nfet_01v8 13754 -2096 13755 -2095 l=30 w=200 "B" "G" 60 0 "D" 200 11600,516 "B" 200 11600,516
+device msubckt sky130_fd_pr__pfet_01v8 13742 -1295 13743 -1294 l=30 w=400 "B" "G" 60 0 "D" 400 23200,916 "B" 400 23200,916
+cap "xor_6t_layout2_3/XM4/D" "xor_6t_layout2_3/GND" 3.49414
+cap "xor_6t_layout2_3/B" "xor_6t_layout2_3/GND" 126.39
+cap "xor_6t_layout2_3/A" "xor_6t_layout2_3/VDD" 0.321398
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_3/GND" 0.0818733
+cap "xor_6t_layout2_3/B" "xor_6t_layout2_3/VDD" 4.60253
+cap "xor_6t_layout2_3/A" "xor_6t_layout2_3/GND" 42.4751
+cap "xor_6t_layout2_3/XM2/D" "xor_6t_layout2_3/GND" 4.29857
+cap "xor_6t_layout2_3/A" "xor_6t_layout2_3/XM2/D" -7.10543e-14
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/m1_1984_n1142#" 0.0404327
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/B" 2.47605
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/VDD" 0.0163632
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/A" 123.809
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/XM6/D" 29.5842
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/XM2/D" 1.96155
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/VDD" 7.64247
+cap "xor_6t_layout2_3/XM6/S" "xor_6t_layout2_3/Y" 0.0198677
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_3/Y" 7.10543e-15
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/XM6/G" 15.2218
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/Y" 6.14864
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/XM6/D" 50.0101
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_3/XM6/D" 0.254657
+cap "xor_6t_layout2_3/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_3/GND" 0.112831
+cap "xor_6t_layout2_3/XM6/S" "xor_6t_layout2_3/XM6/G" 1.42109e-14
+cap "xor_6t_layout2_3/XM6/S" "xor_6t_layout2_3/GND" 13.3616
+cap "xor_6t_layout2_3/XM6/B" "xor_6t_layout2_3/XM5/B" 3.29164
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_3/XM6/B" 22.6915
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_3/XM5/B" 0.288702
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_3/sky130_fd_pr__nfet_01v8_34VMYE_0/B" 2.50341
+cap "xor_6t_layout2_3/sky130_fd_pr__nfet_01v8_34VMYE_0/G" "xor_6t_layout2_3/sky130_fd_pr__nfet_01v8_34VMYE_0/B" 2.84122
+cap "xor_6t_layout2_3/sky130_fd_pr__pfet_01v8_VJT448_0/B" "xor_6t_layout2_3/sky130_fd_pr__nfet_01v8_34VMYE_0/B" 0.320838
+cap "xor_6t_layout2_3/XM2/D" "xor_6t_layout2_3/VDD" 3.33673
+cap "xor_6t_layout2_3/A" "xor_6t_layout2_3/VDD" 16.0788
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/VDD" 22.2517
+cap "xor_6t_layout2_3/B" "xor_6t_layout2_3/GND" 0.0533343
+cap "xor_6t_layout2_3/XM4/D" "xor_6t_layout2_3/GND" 5.61346
+cap "xor_6t_layout2_3/XM2/D" "xor_6t_layout2_3/GND" 1.96963
+cap "xor_6t_layout2_3/A" "xor_6t_layout2_3/GND" 87.9237
+cap "xor_6t_layout2_3/B" "xor_6t_layout2_3/VDD" 0.41931
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_3/XM6/D" 0.593582
+cap "xor_6t_layout2_3/B" "xor_6t_layout2_3/A" -2.84217e-14
+cap "xor_6t_layout2_3/A" "xor_6t_layout2_2/A" 0.278355
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/XM6/D" 14.9835
+cap "xor_6t_layout2_3/B" "xor_6t_layout2_2/A" 0.0220816
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/A" 19.7432
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_3/A" -2.27374e-13
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_3/XM6/D" 0.0534888
+cap "xor_6t_layout2_3/B" "xor_6t_layout2_3/GND" 1.4921
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_2/A" 0.119191
+cap "xor_6t_layout2_3/B" "xor_6t_layout2_2/B" 0.31049
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/VDD" 10.4947
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_3/GND" 10.2907
+cap "xor_6t_layout2_3/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_3/GND" 3.6565
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_3/Y" 4.27001
+cap "xor_6t_layout2_3/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_3/Y" 3.07647
+cap "xor_6t_layout2_3/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_2/XM6/D" 0.345121
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_2/XM6/S" 0.0107751
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/XM6/G" 12.1836
+cap "xor_6t_layout2_3/XM6/D" "xor_6t_layout2_3/GND" 7.82195
+cap "xor_6t_layout2_3/XM6/D" "xor_6t_layout2_3/Y" 1.15123
+cap "xor_6t_layout2_2/XM6/G" "xor_6t_layout2_3/XM6/G" 0.29216
+cap "xor_6t_layout2_3/XM6/D" "xor_6t_layout2_2/XM6/G" 0.259331
+cap "xor_6t_layout2_3/GND" "xor_6t_layout2_3/XM6/S" 3.95864
+cap "xor_6t_layout2_2/XM6/S" "xor_6t_layout2_3/XM6/G" 0.00379328
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_3/sky130_fd_pr__pfet_01v8_VJT448_0/G" 1.59734
+cap "xor_6t_layout2_3/XM5/B" "xor_6t_layout2_3/XM6/B" 2.51733
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_3/XM6/B" 3.55271e-15
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_3/XM5/B" 70.7802
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_3/XM6/D" 0.0433557
+cap "xor_6t_layout2_3/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_3/sky130_fd_pr__pfet_01v8_VJT448_0/B" 5.3426
+cap "xor_6t_layout2_3/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_3/m1_1786_n514#" 0.00165167
+cap "xor_6t_layout2_3/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_3/sky130_fd_pr__pfet_01v8_VJT448_0/G" 1.26223
+cap "xor_6t_layout2_3/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_3/Y" -1.42109e-14
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_2/A" 5.68434e-14
+cap "xor_6t_layout2_2/XM2/D" "xor_6t_layout2_2/GND" 4.83999
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_3/VDD" 115.342
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_2/A" 2.42101
+cap "xor_6t_layout2_2/XM4/D" "xor_6t_layout2_2/GND" 3.57837
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_2/XM2/D" 4.26326e-14
+cap "xor_6t_layout2_3/A" "xor_6t_layout2_2/GND" 6.8252
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_2/XM2/D" 27.8908
+cap "xor_6t_layout2_3/XM1/D" "xor_6t_layout2_2/GND" 0.374969
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_2/GND" 147.188
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_2/GND" 39.9537
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_2/GND" 82.6888
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_3/XM5/D" 3.18446
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_3/A" 0.27838
+cap "xor_6t_layout2_3/A" "xor_6t_layout2_2/XM6/D" 0.0062341
+cap "xor_6t_layout2_2/XM2/D" "xor_6t_layout2_2/GND" 1.94007
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_3/VDD" 2.91952
+cap "xor_6t_layout2_2/XM6/D" "xor_6t_layout2_3/VDD" 30.8035
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_3/VDD" 14.7484
+cap "xor_6t_layout2_3/XM1/D" "xor_6t_layout2_2/A" 0.00369721
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_3/XM5/S" 1.61574
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_3/XM5/D" 0.00202433
+cap "xor_6t_layout2_3/XM5/S" "xor_6t_layout2_2/B" 0.309965
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/A" 134.056
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_3/A" 15.2513
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/XM6/D" 24.1142
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/B" -0.610289
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/m1_1984_n1142#" 0.0438412
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_3/XM1/D" 0.289124
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_3/VDD" 495.442
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_2/GND" 571.409
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_3/Y" 1.39661
+cap "xor_6t_layout2_2/XM6/S" "xor_6t_layout2_2/GND" 12.1027
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_2/XM6/D" 37.409
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_2/XM6/D" 0.213257
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.11489
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_2/VDD" 0.0167303
+cap "xor_6t_layout2_2/XM6/G" "xor_6t_layout2_3/VDD" 0.654353
+cap "xor_6t_layout2_2/XM6/D" "xor_6t_layout2_3/Y" 8.36755
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/XM6/D" 41.3001
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/VDD" 8.37976
+cap "xor_6t_layout2_2/XM6/G" "xor_6t_layout2_2/GND" 18.143
+cap "xor_6t_layout2_2/XM6/S" "xor_6t_layout2_3/XM5/G" 0.0159916
+cap "xor_6t_layout2_3/XM5/S" "xor_6t_layout2_2/GND" 2.65206
+cap "xor_6t_layout2_3/XM5/G" "xor_6t_layout2_2/GND" 8.61993
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_3/XM5/D" 0.768435
+cap "xor_6t_layout2_2/XM6/G" "xor_6t_layout2_2/XM6/D" -2.84217e-14
+cap "xor_6t_layout2_5/m1_868_n352#" "xor_6t_layout2_2/XM6/D" 0.180547
+cap "xor_6t_layout2_3/XM5/G" "xor_6t_layout2_2/XM6/D" 0.20021
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_3/sky130_fd_pr__pfet_01v8_VJT448_0/G" 2.39877
+cap "xor_6t_layout2_2/XM6/G" "xor_6t_layout2_3/XM5/G" 0.296065
+cap "xor_6t_layout2_2/XM6/G" "xor_6t_layout2_3/XM5/D" 0.00333596
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_3/Y" 1.62748
+cap "xor_6t_layout2_2/XM6/S" "xor_6t_layout2_5/A" 0.0562669
+cap "xor_6t_layout2_2/XM6/S" "xor_6t_layout2_3/VDD" 10.827
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_5/A" 6.41154
+cap "xor_6t_layout2_2/XM6/D" "xor_6t_layout2_3/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.343967
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_3/XM5/B" 0.496774
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_5/A" -30.8984
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/A" 0.869816
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/A" 8.08539
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_3/XM5/B" 3.60642
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_5/XM2/D" 5.88669
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_3/XM5/B" 147.241
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_2/XM6/D" 7.45541
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_3/Y" 52.2637
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_3/Y" 2.67028
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_5/XM2/D" 27.0918
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/XM2/D" 0.102662
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/GND" 3.08446
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/XM2/D" 0.00139213
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_5/XM6/D" 6.50474
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/XM6/D" 23.7426
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_5/XM2/D" 26.1944
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_5/VDD" 1.01689
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_3/Y" 35.6256
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_3/sky130_fd_pr__pfet_01v8_VJT448_0/B" 0.215936
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/XM2/D" 5.0469
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/m1_1984_n1142#" 0.045884
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/XM6/D" 0.634925
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_5/XM6/D" 2.81223
+cap "xor_6t_layout2_3/Y" "xor_6t_layout2_5/VDD" 1.71574
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_3/Y" 5.24334
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/XM2/D" -7.10543e-15
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/VDD" 0.00756814
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_5/XM2/D" 5.88669
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/A" 147.491
+cap "xor_6t_layout2_5/XM6/G" "xor_6t_layout2_5/GND" 44.8483
+cap "xor_6t_layout2_5/XM6/D" "xor_6t_layout2_5/GND" 33.0858
+cap "xor_6t_layout2_5/XM6/D" "xor_6t_layout2_5/VDD" 1.29786
+cap "xor_6t_layout2_5/Y" "xor_6t_layout2_5/XM6/D" 1.46402
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/VDD" 4.21646
+cap "xor_6t_layout2_5/Y" "xor_6t_layout2_5/GND" 4.80364
+cap "xor_6t_layout2_5/Y" "xor_6t_layout2_5/VDD" 0.00170365
+cap "xor_6t_layout2_5/XM6/S" "xor_6t_layout2_5/VDD" 0.304726
+cap "xor_6t_layout2_5/XM6/S" "xor_6t_layout2_5/GND" 14.2607
+cap "xor_6t_layout2_5/XM6/S" "xor_6t_layout2_5/Y" 0.654875
+cap "xor_6t_layout2_5/XM6/G" "xor_6t_layout2_5/XM6/D" 5.68434e-14
+cap "xor_6t_layout2_5/XM6/B" "xor_6t_layout2_5/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.374243
+cap "xor_6t_layout2_5/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_5/Y" 0.884708
+cap "xor_6t_layout2_5/XM6/B" "xor_6t_layout2_5/XM5/B" 7.84199
+cap "xor_6t_layout2_5/XM5/B" "xor_6t_layout2_5/Y" 3.18926
+cap "xor_6t_layout2_5/XM6/D" "xor_6t_layout2_5/Y" 0.120499
+cap "xor_6t_layout2_5/XM6/B" "xor_6t_layout2_5/XM6/D" 25.5288
+cap "xor_6t_layout2_5/XM6/B" "xor_6t_layout2_5/Y" 23.6322
+cap "xor_6t_layout2_5/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_5/sky130_fd_pr__nfet_01v8_34VMYE_0/G" 4.19983
+cap "xor_6t_layout2_5/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_5/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.173086
+cap "xor_6t_layout2_5/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_5/sky130_fd_pr__pfet_01v8_VJT448_0/B" 1.80488
+cap "xor_6t_layout2_5/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_5/Y" 10.6453
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_3/VDD" 0.392029
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/A" 112.238
+cap "xor_6t_layout2_1/XM2/D" "xor_6t_layout2_3/VDD" 0.000650503
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/XM2/D" 1.99033
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_3/VDD" 74.6757
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/XM4/D" 5.74363
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_2/XM2/D" 23.5928
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_3/VDD" 23.4396
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_2/GND" 0.0597314
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_2/XM6/D" 1.13687e-13
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_2/GND" 20.1435
+cap "xor_6t_layout2_2/XM6/D" "xor_6t_layout2_3/VDD" 6.51491
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_3/VDD" 9.98391
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_1/A" 0.0200327
+cap "xor_6t_layout2_2/XM6/D" "xor_6t_layout2_1/B" 0.0109897
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_1/A" 0.346853
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_3/VDD" 0.11367
+cap "xor_6t_layout2_1/A" "xor_6t_layout2_3/VDD" 0.118681
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_1/B" 0.311544
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_3/VDD" 2.42609
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_1/XM6/D" 0.00270949
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/XM6/D" 14.7993
+cap "xor_6t_layout2_1/XM6/D" "xor_6t_layout2_3/VDD" 0.00539724
+cap "xor_6t_layout2_2/B" "xor_6t_layout2_2/GND" 1.4694
+cap "xor_6t_layout2_1/XM2/D" "xor_6t_layout2_2/A" 0.00120124
+cap "xor_6t_layout2_1/A" "xor_6t_layout2_2/XM6/D" 0.600556
+cap "xor_6t_layout2_1/XM6/D" "xor_6t_layout2_2/VDD" 0.00387863
+cap "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_5/A" 7.04963
+cap "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_3/VDD" 0.0867399
+cap "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_1/Y" 0.00468704
+cap "xor_6t_layout2_1/XM6/D" "xor_6t_layout2_2/XM6/G" 0.00184619
+cap "xor_6t_layout2_2/XM6/S" "xor_6t_layout2_2/VDD" 1.7053e-13
+cap "xor_6t_layout2_5/XM1/B" "xor_6t_layout2_2/VDD" 0.00556387
+cap "xor_6t_layout2_2/XM6/D" "xor_6t_layout2_2/VDD" 5.68434e-14
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_2/VDD" 0.645408
+cap "xor_6t_layout2_1/XM6/G" "xor_6t_layout2_2/XM6/S" 0.00416406
+cap "xor_6t_layout2_2/XM6/S" "xor_6t_layout2_2/GND" 3.90349
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_2/VDD" 0.00293021
+cap "xor_6t_layout2_3/VDD" "xor_6t_layout2_2/XM6/G" 0.00161163
+cap "xor_6t_layout2_5/m1_868_n352#" "xor_6t_layout2_2/XM6/D" 0.127928
+cap "xor_6t_layout2_1/XM6/G" "xor_6t_layout2_2/XM6/D" 0.26405
+cap "xor_6t_layout2_2/XM6/D" "xor_6t_layout2_2/GND" 6.99583
+cap "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_2/VDD" 1.13687e-13
+cap "xor_6t_layout2_5/m1_868_n352#" "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.109055
+cap "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_2/GND" 2.31048
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_2/XM6/S" 0.312983
+cap "xor_6t_layout2_5/m1_868_n352#" "xor_6t_layout2_2/VDD" 1.56918
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_2/XM6/D" 3.60151
+cap "xor_6t_layout2_1/XM6/D" "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.27933
+cap "xor_6t_layout2_1/XM6/G" "xor_6t_layout2_2/VDD" 0.00185921
+cap "xor_6t_layout2_2/GND" "xor_6t_layout2_2/VDD" 10.1133
+cap "xor_6t_layout2_2/XM6/G" "xor_6t_layout2_2/GND" 11.4405
+cap "xor_6t_layout2_1/XM6/G" "xor_6t_layout2_2/XM6/G" 0.340207
+cap "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_5/XM1/B" 0.0107871
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_2/XM6/D" 0.126815
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_5/GND" 6.17568
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/XM2/D" 2.29848
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_5/VDD" 18.4691
+cap "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_5/A" 4.03631
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/B" 0.111
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_5/XM2/D" 1.98198
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/GND" 1.208
+cap "xor_6t_layout2_5/XM6/D" "xor_6t_layout2_5/VDD" 2.7445
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_5/VDD" 3.23322
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/B" 0.444608
+cap "xor_6t_layout2_5/XM2/D" "xor_6t_layout2_5/VDD" 6.9555
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_5/XM6/D" 3.89997
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/VDD" 3.44746
+cap "xor_6t_layout2_5/XM6/D" "xor_6t_layout2_5/XM2/D" -1.77636e-15
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_5/B" 0.244959
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_5/XM2/D" 1.98198
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/XM6/D" 2.46876
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/A" 2.41053
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/XM6/G" 1.48623
+cap "xor_6t_layout2_5/GND" "xor_6t_layout2_5/XM6/G" 8.05271
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/XM6/D" 3.40839
+cap "xor_6t_layout2_5/XM6/D" "xor_6t_layout2_5/GND" 0.116849
+cap "XNOR1/B" "xor_6t_layout2_5/XM6/S" 1.82307
+cap "xor_6t_layout2_5/VDD" "xor_6t_layout2_5/XM6/S" 1.45933
+cap "XNOR1/B" "xor_6t_layout2_5/XM6/D" 2.45595
+cap "XNOR1/GND" "xor_6t_layout2_5/XM5/B" 6.36925
+cap "xor_6t_layout2_5/XM5/B" "xor_6t_layout2_5/XM6/D" 0.907789
+cap "xor_6t_layout2_5/sky130_fd_pr__pfet_01v8_VJT448_0/G" "XNOR1/B" 8.67258
+cap "XNOR1/GND" "xor_6t_layout2_5/XM6/D" 1.35216
+cap "xor_6t_layout2_5/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_5/XM5/B" 0.393975
+cap "xor_6t_layout2_5/XM5/B" "XNOR1/B" 135.546
+cap "XNOR1/GND" "xor_6t_layout2_5/sky130_fd_pr__pfet_01v8_VJT448_0/G" 2.59067
+cap "XNOR1/GND" "XNOR1/B" -1.42109e-14
+cap "XNOR1/B" "XNOR1/GND" 0.575282
+cap "xor_6t_layout2_5/sky130_fd_pr__pfet_01v8_VJT448_0/G" "XNOR1/GND" 2.03826
+cap "xor_6t_layout2_5/m1_1786_n514#" "XNOR1/GND" 0.0530516
+cap "xor_6t_layout2_5/sky130_fd_pr__pfet_01v8_VJT448_0/B" "XNOR1/GND" 11.2977
+cap "xor_6t_layout2_1/XM2/D" "xor_6t_layout2_1/GND" 4.82532
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/GND" 84.1773
+cap "xor_6t_layout2_1/XM4/D" "xor_6t_layout2_1/GND" 3.622
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_1/GND" 6.97508
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_1/B" 168.136
+cap "xor_6t_layout2_1/m1_1984_n1142#" "xor_6t_layout2_1/GND" 0.000423107
+cap "xor_6t_layout2_2/XM1/D" "xor_6t_layout2_1/GND" 0.453509
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/XM2/D" 22.8357
+cap "xor_6t_layout2_1/A" "xor_6t_layout2_1/GND" 37.9598
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/B" 77.319
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/A" 2.0357
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/XM6/D" 28.2171
+cap "xor_6t_layout2_1/XM6/D" "xor_6t_layout2_1/GND" 22.3092
+cap "xor_6t_layout2_1/B" "xor_6t_layout2_2/A" 0.00238283
+cap "xor_6t_layout2_2/XM5/S" "xor_6t_layout2_1/XM6/D" 0.0478745
+cap "xor_6t_layout2_1/A" "xor_6t_layout2_1/XM6/D" 5.68434e-14
+cap "xor_6t_layout2_1/B" "xor_6t_layout2_2/VDD" 14.9469
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_1/GND" 15.5255
+cap "xor_6t_layout2_1/B" "xor_6t_layout2_1/GND" -0.911861
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/GND" 497.038
+cap "xor_6t_layout2_1/A" "xor_6t_layout2_2/A" 0.347464
+cap "xor_6t_layout2_2/XM5/S" "xor_6t_layout2_1/B" 0.312124
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_2/XM5/D" 3.16328
+cap "xor_6t_layout2_1/m1_1984_n1142#" "xor_6t_layout2_1/GND" 0.041322
+cap "xor_6t_layout2_1/XM2/D" "xor_6t_layout2_1/GND" 1.85014
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/A" 2.39142
+cap "xor_6t_layout2_2/XM1/D" "xor_6t_layout2_1/GND" 0.213438
+cap "xor_6t_layout2_2/XM5/S" "xor_6t_layout2_1/GND" 1.59962
+cap "xor_6t_layout2_1/A" "xor_6t_layout2_1/GND" 128.509
+cap "xor_6t_layout2_2/A" "xor_6t_layout2_1/XM6/D" 0.0204819
+cap "xor_6t_layout2_1/VDD" "xor_6t_layout2_1/GND" 7.96235
+cap "xor_6t_layout2_2/XM5/D" "xor_6t_layout2_1/GND" 0.747714
+cap "xor_6t_layout2_1/XM6/G" "xor_6t_layout2_2/XM5/G" 0.34136
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/GND" 566.048
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/XM6/D" 38.9295
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_1/XM6/D" 34.6715
+cap "xor_6t_layout2_1/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_1/GND" 0.11311
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/XM6/G" 0.653129
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_1/XM6/D" 0.523505
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_1/XM6/G" 14.91
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_1/GND" 6.19364
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/XM6/S" 10.9531
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_2/XM5/S" 2.6203
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_1/XM6/S" 11.5258
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" 2.37749
+cap "xor_6t_layout2_1/XM6/D" "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.27933
+cap "xor_6t_layout2_1/XM6/G" "xor_6t_layout2_2/XM5/S" 0.00164761
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_1/XM6/S" 0.0452822
+cap "xor_6t_layout2_1/XM6/D" "xor_6t_layout2_2/XM5/G" 0.258227
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_1/GND" 0.749004
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_2/XM5/G" 8.12092
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_1/XM6/B" 5.73406
+cap "xor_6t_layout2_1/XM6/B" "xor_6t_layout2_1/Y" 24.3111
+cap "xor_6t_layout2_1/XM6/B" "xor_6t_layout2_5/VDD" 110.721
+cap "xor_6t_layout2_1/XM6/B" "xor_6t_layout2_1/XM5/B" 3.24661
+cap "xor_6t_layout2_5/A" "xor_6t_layout2_1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" 2.62078
+cap "xor_6t_layout2_5/XM5/D" "xor_6t_layout2_1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" 0.593088
+cap "xor_6t_layout2_1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_1/Y" 1.13368
+cap "xor_6t_layout2_1/sky130_fd_pr__pfet_01v8_VJT448_0/B" "xor_6t_layout2_1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" 0.0866452
+cap "xor_6t_layout2_5/XM1/D" "xor_6t_layout2_1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" 0.600367
+cap "xor_6t_layout2_1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_5/VDD" 13.9041
+cap "XNOR1/B" "XNOR1/XM2/D" 52.9004
+cap "XNOR1/B" "XNOR1/GND" 13.6149
+cap "XNOR1/B" "XNOR1/A" 3.42676
+cap "XNOR1/B" "XNOR1/GND" 37.0312
+cap "XNOR1/m1_1984_n1142#" "XNOR1/GND" 0.0448453
+cap "XNOR1/A" "XNOR1/B" 5.48554
+cap "XNOR1/GND" "XNOR1/XM2/D" 4.77092
+cap "XNOR1/XM6/D" "XNOR1/B" 9.32152
+cap "XNOR1/A" "XNOR1/GND" 130.352
+cap "XNOR1/XM6/D" "XNOR1/GND" 20.0593
+cap "XNOR1/B" "XNOR1/XM2/D" 4.4
+cap "XNOR1/XM6/S" "XNOR1/Y" 0.0429309
+cap "XNOR1/GND" "XNOR1/XM6/D" 34.0532
+cap "XNOR1/GND" "XNOR1/XM6/G" 28.1358
+cap "XNOR1/GND" "XNOR1/XM6/S" 21.6719
+cap "XNOR1/GND" "XNOR1/Y" 3.58368
+cap "XNOR1/XM6/D" "XNOR1/XM6/G" 5.68434e-14
+cap "XNOR1/XM6/D" "XNOR1/XM6/S" -5.68434e-14
+cap "XNOR1/XM6/D" "XNOR1/Y" -0.00791417
+cap "XNOR1/GND" "XNOR1/VDD" 5.22689
+cap "XNOR1/XM6/B" "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.116198
+cap "D" "XNOR1/Y" 0.791367
+cap "XNOR1/XM6/B" "XNOR1/XM6/D" 18.6179
+cap "XNOR1/XM6/S" "XNOR1/Y" 0.047567
+cap "D" "XNOR1/XM6/D" 2.07254
+cap "D" "XNOR1/XM6/B" 4.29092
+cap "XNOR1/XM6/B" "XNOR1/XM5/B" 6.35099
+cap "XNOR1/XM6/D" "XNOR1/Y" 12.8812
+cap "XNOR1/XM6/B" "XNOR1/Y" 24.9561
+cap "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/B" "XNOR1/Y" -1.77636e-15
+cap "XNOR1/Y" "XNOR1/sky130_fd_pr__nfet_01v8_34VMYE_0/G" 3.02684
+cap "XNOR1/Y" "D" 0.750607
+cap "XNOR1/Y" "XNOR1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" 1.10969
+cap "XNOR1/sky130_fd_pr__nfet_01v8_34VMYE_0/G" "D" 1.79348
+cap "XNOR1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "D" 4.31252
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/GND" 25.2312
+cap "xor_6t_layout2_1/B" "xor_6t_layout2_2/VDD" 0.402013
+cap "xor_6t_layout2_1/B" "xor_6t_layout2_1/GND" 0.060942
+cap "xor_6t_layout2_1/A" "xor_6t_layout2_2/VDD" 51.068
+cap "xor_6t_layout2_1/A" "xor_6t_layout2_1/GND" 131.292
+cap "xor_6t_layout2_1/XM2/D" "xor_6t_layout2_2/VDD" 21.655
+cap "xor_6t_layout2_1/XM4/D" "xor_6t_layout2_1/GND" 5.81098
+cap "xor_6t_layout2_1/XM2/D" "xor_6t_layout2_1/GND" 2.30433
+cap "xor_6t_layout2_0/XM6/G" "xor_6t_layout2_1/B" 0.0195549
+cap "xor_6t_layout2_0/B" "xor_6t_layout2_1/B" 0.325378
+cap "xor_6t_layout2_0/XM6/G" "xor_6t_layout2_1/A" 0.294032
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_1/B" 1.42072
+cap "xor_6t_layout2_0/XM6/G" "xor_6t_layout2_2/VDD" 0.11165
+cap "xor_6t_layout2_0/XM6/G" "xor_6t_layout2_1/XM6/D" 0.565432
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/B" 0.00517216
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_1/A" 19.5508
+cap "xor_6t_layout2_0/B" "xor_6t_layout2_1/XM6/D" 0.0121597
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/A" 1.86479
+cap "xor_6t_layout2_1/XM6/D" "xor_6t_layout2_1/A" 1.13687e-13
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_2/VDD" 9.53325
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_1/XM6/D" 14.6006
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/XM6/D" 3.32029
+cap "xor_6t_layout2_1/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_2/VDD" 0.0918774
+cap "xor_6t_layout2_0/XM6/G" "xor_6t_layout2_1/XM6/D" 0.124399
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_1/VDD" 3.90809
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_1/XM6/S" 3.63079
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_1/XM6/G" 11.2395
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_1/XM6/D" 1.03496
+cap "xor_6t_layout2_1/XM6/G" "xor_6t_layout2_2/VDD" 0.00172405
+cap "xor_6t_layout2_1/XM6/G" "xor_6t_layout2_0/XM6/S" 0.00156515
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_1/VDD" 9.63446
+cap "xor_6t_layout2_2/VDD" "xor_6t_layout2_1/VDD" 0.0174924
+cap "xor_6t_layout2_0/XM6/S" "xor_6t_layout2_1/VDD" 0.00675302
+cap "xor_6t_layout2_1/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_1/Y" 2.76181
+cap "xor_6t_layout2_1/GND" "xor_6t_layout2_1/XM6/D" 5.99973
+cap "xor_6t_layout2_1/XM6/G" "xor_6t_layout2_0/XM6/G" 0.307641
+cap "xor_6t_layout2_1/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_0/XM6/D" 0.358209
+cap "xor_6t_layout2_1/XM6/S" "xor_6t_layout2_1/Y" -7.10543e-15
+cap "xor_6t_layout2_1/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_1/GND" 2.16623
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_1/XM6/D" 0.0388051
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_1/sky130_fd_pr__pfet_01v8_VJT448_0/G" 1.47174
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_1/XM5/B" 60.7922
+cap "xor_6t_layout2_1/XM5/B" "xor_6t_layout2_1/XM6/B" 1.77744
+cap "xor_6t_layout2_1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_1/Y" 0.108287
+cap "xor_6t_layout2_1/sky130_fd_pr__pfet_01v8_VJT448_0/B" "xor_6t_layout2_1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" 4.21059
+cap "XNOR1/A" "XNOR1/B" -15.5834
+cap "XNOR1/A" "XNOR1/XM2/D" 32.2167
+cap "XNOR1/VDD" "XNOR1/A" 39.9652
+cap "XNOR1/XM2/D" "XNOR1/B" 2.61915
+cap "XNOR1/VDD" "XNOR1/A" 39.3529
+cap "XNOR1/XM2/D" "XNOR1/A" 8.66531
+cap "XNOR1/XM2/D" "XNOR1/VDD" 0.414313
+cap "XNOR1/GND" "XNOR1/XM6/D" 2.99893
+cap "XNOR1/XM6/D" "XNOR1/B" 0.388944
+cap "XNOR1/XM6/D" "XNOR1/A" 10.9975
+cap "XNOR1/VDD" "XNOR1/XM6/D" -5.68434e-14
+cap "XNOR1/GND" "XNOR1/B" -1.18933
+cap "XNOR1/GND" "XNOR1/A" 27.4859
+cap "XNOR1/GND" "XNOR1/VDD" 0.0105117
+cap "XNOR1/B" "XNOR1/A" 0.342969
+cap "XNOR1/VDD" "XNOR1/B" 0.275795
+cap "XNOR1/GND" "XNOR1/VDD" 0.0164476
+cap "XNOR1/Y" "XNOR1/XM6/S" 3.90672
+cap "XNOR1/XM6/D" "XNOR1/VDD" -5.68434e-14
+cap "XNOR1/GND" "XNOR1/XM6/D" 4.84742
+cap "XNOR1/GND" "XNOR1/XM6/G" 7.18112
+cap "XNOR1/Y" "XNOR1/VDD" -1.42109e-14
+cap "XNOR1/XM6/G" "XNOR1/XM6/D" -5.68434e-14
+cap "XNOR1/GND" "XNOR1/XM6/S" -2.6971
+cap "XNOR1/Y" "XNOR1/XM6/D" 2.40865
+cap "XNOR1/XM6/D" "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/G" -7.10543e-15
+cap "D" "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/G" 1.67605
+cap "XNOR1/XM6/D" "XNOR1/XM5/B" 0.102612
+cap "XNOR1/XM6/D" "XNOR1/Y" 9.39211
+cap "XNOR1/XM5/B" "D" 7.33084
+cap "D" "XNOR1/Y" 3.70672
+cap "XNOR1/XM6/S" "XNOR1/Y" 4.33218
+cap "G" "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/G" 2.63158
+cap "XNOR1/XM5/B" "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/G" 1.05981
+cap "XNOR1/XM6/B" "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.043542
+cap "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/G" "XNOR1/Y" 1.51857
+cap "XNOR1/XM5/B" "G" 1.06141
+cap "XNOR1/XM6/B" "XNOR1/XM5/B" 0.00664067
+cap "XNOR1/XM5/B" "XNOR1/Y" 22.3958
+cap "XNOR1/XM6/D" "D" 0.0461807
+cap "XNOR1/XM6/B" "XNOR1/Y" 6.05511
+cap "XNOR1/Y" "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/B" 0.0437387
+cap "G" "XNOR1/Y" -7.10543e-15
+cap "G" "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/B" 2.13862
+cap "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/G" "D" 1.41139
+cap "XNOR1/Y" "D" 2.93376
+cap "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/B" "D" 9.11295
+cap "G" "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/G" 2.62676
+cap "XNOR1/m1_1786_n514#" "D" 0.0362352
+cap "G" "D" -1.42109e-14
+cap "xor_6t_layout2_0/XM2/D" "xor_6t_layout2_1/VDD" 21.1258
+cap "xor_6t_layout2_1/XM1/D" "xor_6t_layout2_0/GND" 0.387386
+cap "xor_6t_layout2_0/XM2/D" "xor_6t_layout2_0/A" -1.42109e-14
+cap "xor_6t_layout2_0/XM2/D" "xor_6t_layout2_0/GND" 3.5647
+cap "xor_6t_layout2_1/A" "xor_6t_layout2_0/GND" 6.72642
+cap "xor_6t_layout2_0/B" "xor_6t_layout2_1/VDD" 113.925
+cap "xor_6t_layout2_1/VDD" "xor_6t_layout2_0/GND" 86.2565
+cap "xor_6t_layout2_0/A" "xor_6t_layout2_1/VDD" 3.2161
+cap "xor_6t_layout2_0/B" "xor_6t_layout2_0/GND" 27.8974
+cap "xor_6t_layout2_0/A" "xor_6t_layout2_0/GND" 23.4383
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_1/XM5/D" 2.97254
+cap "xor_6t_layout2_1/A" "xor_6t_layout2_0/GND" 14.844
+cap "xor_6t_layout2_1/A" "xor_6t_layout2_0/A" 0.294056
+cap "xor_6t_layout2_1/XM5/S" "xor_6t_layout2_0/B" 0.324873
+cap "xor_6t_layout2_1/XM1/D" "xor_6t_layout2_0/GND" 0.213608
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_1/VDD" 389.637
+cap "xor_6t_layout2_1/XM1/D" "xor_6t_layout2_0/A" 0.00141905
+cap "xor_6t_layout2_0/A" "xor_6t_layout2_1/VDD" 2.67937
+cap "xor_6t_layout2_0/XM6/D" "xor_6t_layout2_1/VDD" 28.1757
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_0/m1_1984_n1142#" 0.0428703
+cap "xor_6t_layout2_1/XM5/D" "xor_6t_layout2_0/B" 0.000544577
+cap "xor_6t_layout2_0/A" "xor_6t_layout2_0/GND" 124.869
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_0/XM6/D" 17.7429
+cap "xor_6t_layout2_0/B" "xor_6t_layout2_1/VDD" 13.8053
+cap "xor_6t_layout2_1/XM5/S" "xor_6t_layout2_0/GND" 1.53519
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_0/B" -1.26161
+cap "xor_6t_layout2_1/XM5/S" "xor_6t_layout2_0/XM6/D" 0.000591455
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_0/XM2/D" 1.39194
+cap "xor_6t_layout2_1/XM5/D" "xor_6t_layout2_0/XM6/G" 0.00125171
+cap "xor_6t_layout2_0/XM6/D" "xor_6t_layout2_1/VDD" 35.1875
+cap "xor_6t_layout2_0/XM6/G" "xor_6t_layout2_1/VDD" 0.604079
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_0/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.12299
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_0/GND" 0.783012
+cap "xor_6t_layout2_0/XM6/S" "xor_6t_layout2_1/XM5/G" 0.00725516
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_1/XM5/G" 7.88699
+cap "xor_6t_layout2_0/XM6/S" "xor_6t_layout2_0/GND" 11.472
+cap "xor_6t_layout2_0/XM6/D" "xor_6t_layout2_1/XM5/G" 0.126005
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_0/VDD" 8.48179
+cap "xor_6t_layout2_0/XM6/D" "xor_6t_layout2_1/Y" 7.12895
+cap "xor_6t_layout2_0/XM6/D" "xor_6t_layout2_0/GND" 34.7983
+cap "xor_6t_layout2_1/XM5/D" "xor_6t_layout2_0/GND" 0.6638
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_1/XM5/S" 2.48859
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_1/Y" 1.68443
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_0/GND" 6.23062
+cap "xor_6t_layout2_1/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_0/GND" 2.29146
+cap "xor_6t_layout2_0/XM6/G" "xor_6t_layout2_1/XM5/G" 0.310354
+cap "xor_6t_layout2_0/XM6/G" "xor_6t_layout2_0/GND" 16.0512
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_1/VDD" 436.034
+cap "xor_6t_layout2_0/XM6/S" "xor_6t_layout2_1/VDD" 9.92871
+cap "xor_6t_layout2_1/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_0/XM6/D" 0.358209
+cap "xor_6t_layout2_0/XM6/D" "xor_6t_layout2_0/XM6/G" 2.84217e-14
+cap "xor_6t_layout2_4/VDD" "xor_6t_layout2_1/Y" -0.7223
+cap "xor_6t_layout2_4/XM2/D" "xor_6t_layout2_1/Y" -13.2759
+cap "xor_6t_layout2_4/GND" "xor_6t_layout2_4/A" 0.828851
+cap "xor_6t_layout2_4/XM2/D" "xor_6t_layout2_4/A" 2.02882
+cap "xor_6t_layout2_4/GND" "xor_6t_layout2_1/XM5/B" 108.062
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_1/Y" 13.859
+cap "xor_6t_layout2_4/GND" "xor_6t_layout2_4/VDD" 2.84513
+cap "xor_6t_layout2_4/GND" "xor_6t_layout2_4/XM2/D" 0.0703087
+cap "xor_6t_layout2_1/XM5/B" "xor_6t_layout2_1/Y" 5.64761
+cap "xor_6t_layout2_0/XM6/D" "xor_6t_layout2_1/Y" 5.84247
+cap "xor_6t_layout2_1/XM5/B" "xor_6t_layout2_4/A" 0.345912
+cap "xor_6t_layout2_4/GND" "xor_6t_layout2_1/Y" 35.7101
+cap "xor_6t_layout2_4/GND" "xor_6t_layout2_4/XM6/D" 22.3928
+cap "xor_6t_layout2_4/VDD" "xor_6t_layout2_4/A" 1.2848
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_4/XM6/D" 6.14118
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_4/XM6/D" 1.0735
+cap "xor_6t_layout2_4/VDD" "xor_6t_layout2_4/XM6/D" 0.0386907
+cap "xor_6t_layout2_4/XM2/D" "xor_6t_layout2_4/GND" 5.32117
+cap "xor_6t_layout2_4/XM2/D" "xor_6t_layout2_1/Y" 57.0219
+cap "xor_6t_layout2_4/XM2/D" "xor_6t_layout2_4/A" 2.02882
+cap "xor_6t_layout2_4/GND" "xor_6t_layout2_1/sky130_fd_pr__pfet_01v8_VJT448_0/B" 0.296506
+cap "xor_6t_layout2_4/GND" "xor_6t_layout2_4/m1_1984_n1142#" 0.0404327
+cap "xor_6t_layout2_1/Y" "xor_6t_layout2_4/GND" 52.9107
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_1/Y" 9.76968
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_4/GND" 104.358
+cap "xor_6t_layout2_4/VDD" "xor_6t_layout2_4/GND" 0.00561226
+cap "xor_6t_layout2_4/VDD" "xor_6t_layout2_1/Y" 5.34633
+cap "xor_6t_layout2_4/B" "xor_6t_layout2_4/GND" 12.5755
+cap "xor_6t_layout2_4/B" "xor_6t_layout2_4/VDD" 2.18454
+cap "xor_6t_layout2_4/B" "XNOR1/A" 3.62508
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_4/XM6/D" 5.68434e-14
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_4/GND" 62.0607
+cap "xor_6t_layout2_4/A" "XNOR1/A" 0.00937515
+cap "xor_6t_layout2_4/XM6/D" "xor_6t_layout2_4/GND" 33.8459
+cap "xor_6t_layout2_4/VDD" "xor_6t_layout2_4/XM6/D" 0.753637
+cap "xor_6t_layout2_4/XM6/D" "XNOR1/A" 2.59556
+cap "XNOR1/A" "xor_6t_layout2_4/GND" 1.59762
+cap "xor_6t_layout2_4/VDD" "xor_6t_layout2_4/GND" 4.08284
+cap "xor_6t_layout2_4/XM6/B" "XNOR1/A" 198.597
+cap "xor_6t_layout2_4/XM6/B" "xor_6t_layout2_4/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.136149
+cap "xor_6t_layout2_4/XM6/D" "XNOR1/VDD" 4.70976
+cap "xor_6t_layout2_4/XM6/B" "XNOR1/VDD" 10.6161
+cap "xor_6t_layout2_4/XM6/B" "xor_6t_layout2_4/XM6/G" 9.9679e-05
+cap "XNOR1/VDD" "XNOR1/A" 38.0205
+cap "xor_6t_layout2_4/XM6/D" "xor_6t_layout2_4/XM6/B" 20.6243
+cap "xor_6t_layout2_4/XM6/D" "XNOR1/A" 20.6239
+cap "XNOR1/VDD" "XNOR1/A" 38.0205
+cap "XNOR1/VDD" "XNOR1/XM1/D" 0.414313
+cap "xor_6t_layout2_0/A" "xor_6t_layout2_0/GND" 1.80837
+cap "xor_6t_layout2_1/VDD" "xor_6t_layout2_0/XM2/D" 27.9326
+cap "xor_6t_layout2_0/XM2/D" "xor_6t_layout2_0/GND" 0.0136759
+cap "xor_6t_layout2_1/VDD" "xor_6t_layout2_0/B" 0.400166
+cap "xor_6t_layout2_1/VDD" "xor_6t_layout2_0/A" 82.6125
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_0/A" 5.03078
+cap "xor_6t_layout2_0/GND" "xor_6t_layout2_1/VDD" 0.00144037
+cap "xor_6t_layout2_0/B" "xor_6t_layout2_1/VDD" 0.0395676
+cap "xor_6t_layout2_0/B" "xor_6t_layout2_0/GND" 0.000943287
+cap "xor_6t_layout2_0/A" "xor_6t_layout2_0/XM6/D" -1.13687e-13
+cap "xor_6t_layout2_1/VDD" "xor_6t_layout2_0/XM6/D" 6.75174
+cap "xor_6t_layout2_1/VDD" "xor_6t_layout2_0/A" 2.21896
+cap "xor_6t_layout2_0/XM6/G" "xor_6t_layout2_0/GND" 2.94107
+cap "xor_6t_layout2_0/VDD" "xor_6t_layout2_0/XM6/S" 5.68434e-14
+cap "xor_6t_layout2_0/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_0/GND" -0.00764987
+cap "xor_6t_layout2_0/VDD" "xor_6t_layout2_1/VDD" 0.0143663
+cap "xor_6t_layout2_0/XM6/G" "xor_6t_layout2_1/VDD" 0.00126189
+cap "xor_6t_layout2_0/VDD" "xor_6t_layout2_4/A" 1.51015
+cap "xor_6t_layout2_0/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_1/VDD" 0.0707613
+cap "xor_6t_layout2_0/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_4/A" 6.91194
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_0/XM6/S" 0.191779
+cap "xor_6t_layout2_0/XM6/D" "xor_6t_layout2_0/GND" 0.116933
+cap "xor_6t_layout2_0/XM6/D" "xor_6t_layout2_4/A" 3.6818
+cap "xor_6t_layout2_0/sky130_fd_pr__pfet_01v8_VJT448_0/G" "xor_6t_layout2_0/VDD" -1.13687e-13
+cap "xor_6t_layout2_0/VDD" "xor_6t_layout2_0/GND" 0.000706055
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_0/XM6/D" 0.104101
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_4/B" -2.63842
+cap "xor_6t_layout2_4/B" "xor_6t_layout2_4/VDD" -3.52411
+cap "xor_6t_layout2_4/XM2/D" "xor_6t_layout2_4/A" 2.91352
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_4/VDD" 40.7712
+cap "xor_6t_layout2_4/XM2/D" "xor_6t_layout2_4/VDD" 3.22064
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_0/sky130_fd_pr__pfet_01v8_VJT448_0/G" 3.81206
+cap "xor_6t_layout2_4/B" "xor_6t_layout2_4/A" 1.55931
+cap "xor_6t_layout2_4/VDD" "xor_6t_layout2_4/XM2/D" 8.29554
+cap "xor_6t_layout2_4/VDD" "xor_6t_layout2_4/XM6/D" 2.9165
+cap "xor_6t_layout2_4/XM6/D" "xor_6t_layout2_4/XM2/D" -3.55271e-15
+cap "xor_6t_layout2_4/B" "xor_6t_layout2_4/GND" 0.00545215
+cap "xor_6t_layout2_4/VDD" "xor_6t_layout2_4/A" 5.9202
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_4/XM2/D" 2.91352
+cap "xor_6t_layout2_4/XM6/D" "xor_6t_layout2_4/A" 3.54071
+cap "xor_6t_layout2_4/B" "xor_6t_layout2_4/VDD" 0.248142
+cap "xor_6t_layout2_4/VDD" "xor_6t_layout2_4/GND" 0.0393227
+cap "xor_6t_layout2_4/B" "xor_6t_layout2_4/XM2/D" -2.22045e-16
+cap "xor_6t_layout2_4/Y" "xor_6t_layout2_4/VDD" 0.566961
+cap "xor_6t_layout2_4/GND" "xor_6t_layout2_4/XM6/D" 0.116933
+cap "xor_6t_layout2_4/XM6/D" "xor_6t_layout2_4/VDD" 5.3428
+cap "xor_6t_layout2_4/GND" "xor_6t_layout2_4/A" 7.99691
+cap "xor_6t_layout2_4/A" "xor_6t_layout2_4/VDD" 14.8375
+cap "xor_6t_layout2_4/GND" "xor_6t_layout2_4/VDD" 0.0332751
+cap "xor_6t_layout2_4/B" "xor_6t_layout2_4/VDD" 4.43782
+cap "xor_6t_layout2_4/XM6/D" "XNOR1/VDD" 3.11315
+cap "xor_6t_layout2_4/Y" "XNOR1/VDD" 31.5276
+cap "XNOR1/VDD" "xor_6t_layout2_4/sky130_fd_pr__pfet_01v8_VJT448_0/G" 3.9573
+cap "xor_6t_layout2_4/XM6/B" "XNOR1/VDD" 0.0140757
+cap "xor_6t_layout2_4/XM6/B" "xor_6t_layout2_4/sky130_fd_pr__pfet_01v8_VJT448_0/G" 0.0413656
+cap "xor_6t_layout2_4/Y" "XNOR1/VDD" 20.0249
+cap "XNOR1/VDD" "xor_6t_layout2_4/sky130_fd_pr__pfet_01v8_VJT448_0/G" 1.67824
+cap "XNOR1/VDD" "xor_6t_layout2_4/sky130_fd_pr__nfet_01v8_34VMYE_0/G" 0.0462546
+merge "xor_6t_layout2_5/XM5/G" "xor_6t_layout2_5/XM6/G" -643.307 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -106880 -1868 0 0 0 0 0 0 0 0 0 0
+merge "xor_6t_layout2_5/XM6/G" "xor_6t_layout2_2/Y"
+merge "xor_6t_layout2_2/Y" "xor_6t_layout2_5/A"
+merge "xor_6t_layout2_5/A" "m1_4226_n4654#"
+merge "xor_6t_layout2_5/XM6/S" "xor_6t_layout2_5/B" -772.364 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -79148 -1632 0 0 0 0 0 0 0 0 0 0
+merge "xor_6t_layout2_5/B" "xor_6t_layout2_3/Y"
+merge "xor_6t_layout2_3/Y" "m1_4230_n7450#"
+merge "xor_6t_layout2_4/sky130_fd_pr__pfet_01v8_VJT448_0/B" "xor_6t_layout2_4/XM5/B" -17307.7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2046296 -30672 0 0 0 0 0 0 0 0 0 0
+merge "xor_6t_layout2_4/XM5/B" "xor_6t_layout2_0/sky130_fd_pr__pfet_01v8_VJT448_0/B"
+merge "xor_6t_layout2_0/sky130_fd_pr__pfet_01v8_VJT448_0/B" "xor_6t_layout2_0/XM5/B"
+merge "xor_6t_layout2_0/XM5/B" "xor_6t_layout2_4/VDD"
+merge "xor_6t_layout2_4/VDD" "xor_6t_layout2_0/VDD"
+merge "xor_6t_layout2_0/VDD" "m1_3702_2218#"
+merge "m1_3702_2218#" "xor_6t_layout2_1/VDD"
+merge "xor_6t_layout2_1/VDD" "xor_6t_layout2_5/sky130_fd_pr__pfet_01v8_VJT448_0/B"
+merge "xor_6t_layout2_5/sky130_fd_pr__pfet_01v8_VJT448_0/B" "xor_6t_layout2_5/XM5/B"
+merge "xor_6t_layout2_5/XM5/B" "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/B"
+merge "xor_6t_layout2_2/sky130_fd_pr__pfet_01v8_VJT448_0/B" "xor_6t_layout2_2/XM5/B"
+merge "xor_6t_layout2_2/XM5/B" "xor_6t_layout2_5/VDD"
+merge "xor_6t_layout2_5/VDD" "xor_6t_layout2_2/VDD"
+merge "xor_6t_layout2_2/VDD" "m1_3688_n3420#"
+merge "m1_3688_n3420#" "xor_6t_layout2_3/VDD"
+merge "xor_6t_layout2_3/VDD" "m1_n686_n6214#"
+merge "m1_n686_n6214#" "xor_6t_layout2_4/sky130_fd_pr__nfet_01v8_34VMYE_0/B"
+merge "xor_6t_layout2_4/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_4/XM6/B"
+merge "xor_6t_layout2_4/XM6/B" "xor_6t_layout2_0/sky130_fd_pr__nfet_01v8_34VMYE_0/B"
+merge "xor_6t_layout2_0/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_0/XM6/B"
+merge "xor_6t_layout2_0/XM6/B" "xor_6t_layout2_4/GND"
+merge "xor_6t_layout2_4/GND" "xor_6t_layout2_4/VSUBS"
+merge "xor_6t_layout2_4/VSUBS" "xor_6t_layout2_0/VSUBS"
+merge "xor_6t_layout2_0/VSUBS" "xor_6t_layout2_0/GND"
+merge "xor_6t_layout2_0/GND" "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/B"
+merge "XNOR1/sky130_fd_pr__pfet_01v8_VJT448_0/B" "XNOR1/XM5/B"
+merge "XNOR1/XM5/B" "XNOR1/VDD"
+merge "XNOR1/VDD" "m1_8232_2310#"
+merge "m1_8232_2310#" "XNOR1/sky130_fd_pr__nfet_01v8_34VMYE_0/B"
+merge "XNOR1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "XNOR1/XM6/B"
+merge "XNOR1/XM6/B" "XNOR1/VSUBS"
+merge "XNOR1/VSUBS" "XNOR1/GND"
+merge "XNOR1/GND" "xor_6t_layout2_1/sky130_fd_pr__nfet_01v8_34VMYE_0/B"
+merge "xor_6t_layout2_1/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_1/XM6/B"
+merge "xor_6t_layout2_1/XM6/B" "xor_6t_layout2_1/GND"
+merge "xor_6t_layout2_1/GND" "m1_3738_n2842#"
+merge "m1_3738_n2842#" "xor_6t_layout2_1/VSUBS"
+merge "xor_6t_layout2_1/VSUBS" "xor_6t_layout2_5/sky130_fd_pr__nfet_01v8_34VMYE_0/B"
+merge "xor_6t_layout2_5/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_5/XM6/B"
+merge "xor_6t_layout2_5/XM6/B" "xor_6t_layout2_2/sky130_fd_pr__nfet_01v8_34VMYE_0/B"
+merge "xor_6t_layout2_2/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "xor_6t_layout2_2/XM6/B"
+merge "xor_6t_layout2_2/XM6/B" "xor_6t_layout2_2/GND"
+merge "xor_6t_layout2_2/GND" "xor_6t_layout2_3/sky130_fd_pr__nfet_01v8_34VMYE_0/B"
+merge "xor_6t_layout2_3/sky130_fd_pr__nfet_01v8_34VMYE_0/B" "m1_8256_n5788#"
+merge "m1_8256_n5788#" "xor_6t_layout2_3/XM6/B"
+merge "xor_6t_layout2_3/XM6/B" "xor_6t_layout2_5/VSUBS"
+merge "xor_6t_layout2_5/VSUBS" "xor_6t_layout2_5/GND"
+merge "xor_6t_layout2_5/GND" "xor_6t_layout2_2/VSUBS"
+merge "xor_6t_layout2_2/VSUBS" "m1_3686_n8486#"
+merge "m1_3686_n8486#" "xor_6t_layout2_3/VSUBS"
+merge "xor_6t_layout2_3/VSUBS" "xor_6t_layout2_3/GND"
+merge "xor_6t_layout2_3/GND" "B"
+merge "xor_6t_layout2_4/Y" "XNOR1/A" -849.261 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -83620 -1848 0 0 0 0 0 0 0 0 0 0
+merge "XNOR1/A" "m1_8558_n1402#"
+merge "XNOR1/XM5/S" "XNOR1/XM6/S" -862.48 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -112948 -2048 0 0 0 0 0 0 0 0 0 0
+merge "XNOR1/XM6/S" "XNOR1/B"
+merge "XNOR1/B" "xor_6t_layout2_5/Y"
+merge "xor_6t_layout2_5/Y" "m1_8574_n2206#"
+merge "xor_6t_layout2_4/XM6/G" "xor_6t_layout2_4/XM4/S" -473.614 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -31652 -1052 0 0 0 0 0 0 0 0 0 0
+merge "xor_6t_layout2_4/XM4/S" "xor_6t_layout2_0/Y"
+merge "xor_6t_layout2_0/Y" "xor_6t_layout2_4/A"
+merge "xor_6t_layout2_4/A" "m1_4264_1100#"
+merge "xor_6t_layout2_4/B" "xor_6t_layout2_1/Y" -761.716 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -67824 -1512 0 0 0 0 0 0 0 0 0 0
+merge "xor_6t_layout2_1/Y" "m1_4292_n1864#"
+merge "XNOR1/Y" "G" -430.358 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -22572 -1392 0 0 -4488 -400 -35712 -1240 -8072 -372 -10872 -428 0 0 0 0 0 0

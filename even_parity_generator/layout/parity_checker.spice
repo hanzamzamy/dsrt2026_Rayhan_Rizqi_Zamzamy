@@ -1,0 +1,34 @@
+* NGSPICE file created from parity_checker.ext - technology: sky130A
+
+.subckt sky130_fd_pr__pfet_01v8_VJT448 B D S G
+X0 S G D B sky130_fd_pr__pfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_34VMYE B D S G
+X0 S G D B sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+.ends
+
+.subckt xor_6t_layout2 VDD Y A B GND
+XXM1 VDD XM2/D VDD A sky130_fd_pr__pfet_01v8_VJT448
+XXM2 GND XM2/D GND A sky130_fd_pr__nfet_01v8_34VMYE
+XXM3 VDD XM6/D A B sky130_fd_pr__pfet_01v8_VJT448
+XXM4 GND XM6/D A B sky130_fd_pr__nfet_01v8_34VMYE
+XXM5 VDD XM6/D B A sky130_fd_pr__pfet_01v8_VJT448
+XXM6 GND XM6/D B A sky130_fd_pr__nfet_01v8_34VMYE
+Xsky130_fd_pr__nfet_01v8_34VMYE_0 GND Y GND XM6/D sky130_fd_pr__nfet_01v8_34VMYE
+Xsky130_fd_pr__pfet_01v8_VJT448_0 VDD Y VDD sky130_fd_pr__pfet_01v8_VJT448_0/G sky130_fd_pr__pfet_01v8_VJT448
+R0 A A sky130_fd_pr__res_generic_m1 w=163.83 l=0.86
+.ends
+
+.subckt parity_checker D S G
+XXNOR1 S G XNOR1/A XNOR1/B S xor_6t_layout2
+Xxor_6t_layout2_0 S xor_6t_layout2_4/A xor_6t_layout2_0/A xor_6t_layout2_0/B S xor_6t_layout2
+Xxor_6t_layout2_1 S xor_6t_layout2_4/B xor_6t_layout2_1/A xor_6t_layout2_1/B S xor_6t_layout2
+Xxor_6t_layout2_2 S xor_6t_layout2_5/A xor_6t_layout2_2/A xor_6t_layout2_2/B S xor_6t_layout2
+Xxor_6t_layout2_3 S xor_6t_layout2_5/B xor_6t_layout2_3/A xor_6t_layout2_3/B S xor_6t_layout2
+Xxor_6t_layout2_4 S XNOR1/A xor_6t_layout2_4/A xor_6t_layout2_4/B S xor_6t_layout2
+Xxor_6t_layout2_5 S XNOR1/B xor_6t_layout2_5/A xor_6t_layout2_5/B S xor_6t_layout2
+X0 S G D S sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X1 S G D S sky130_fd_pr__pfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+.ends
+
