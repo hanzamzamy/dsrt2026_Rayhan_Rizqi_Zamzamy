@@ -1,0 +1,69 @@
+* NGSPICE file created from xor_6t_layout2.ext - technology: sky130A
+
+.subckt sky130_fd_pr__pfet_01v8_VJT448 B D S G sub
+X0 S G D B sky130_fd_pr__pfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+C0 S D 0.33186f
+C1 B S 0.17359f
+C2 G S 0.04626f
+C3 B D 0.17359f
+C4 G D 0.04626f
+C5 B G 0.26124f
+C6 S sub 0.06309f
+C7 D sub 0.06309f
+C8 G sub 0.08938f
+C9 B sub 1.46341f
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_34VMYE B D S G
+X0 S G D B sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+C0 G S 0.03352f
+C1 D S 0.16718f
+C2 G D 0.03352f
+C3 S B 0.13049f
+C4 D B 0.13049f
+C5 G B 0.3275f
+.ends
+
+.subckt xor_6t_layout2 VDD Y A B GND
+XXM1 VDD XM2/D VDD A GND sky130_fd_pr__pfet_01v8_VJT448
+XXM2 GND XM2/D GND A sky130_fd_pr__nfet_01v8_34VMYE
+XXM3 VDD XM6/D A B GND sky130_fd_pr__pfet_01v8_VJT448
+XXM4 GND XM6/D A B sky130_fd_pr__nfet_01v8_34VMYE
+XXM5 VDD XM6/D B A GND sky130_fd_pr__pfet_01v8_VJT448
+XXM6 GND XM6/D B A sky130_fd_pr__nfet_01v8_34VMYE
+Xsky130_fd_pr__nfet_01v8_34VMYE_0 GND Y GND XM6/D sky130_fd_pr__nfet_01v8_34VMYE
+Xsky130_fd_pr__pfet_01v8_VJT448_0 VDD Y VDD sky130_fd_pr__pfet_01v8_VJT448_0/G GND
++ sky130_fd_pr__pfet_01v8_VJT448
+R0 A A sky130_fd_pr__res_generic_m1 w=163.82001 l=0.86
+C0 XM6/D XM2/D 0.01847f
+C1 m1_1984_n1142# A 0.00366f
+C2 XM2/D B 0.09543f
+C3 A VDD 0.81358f
+C4 Y XM6/D 0.17793f
+C5 sky130_fd_pr__pfet_01v8_VJT448_0/G A 0.00829f
+C6 Y B 0.10384f
+C7 XM6/D B 1.60311f
+C8 XM2/D VDD 0.11136f
+C9 Y VDD 0.22909f
+C10 m1_1984_n1142# XM6/D 0
+C11 XM6/D VDD 0.57756f
+C12 Y sky130_fd_pr__pfet_01v8_VJT448_0/G 0.08048f
+C13 m1_1984_n1142# B 0.01017f
+C14 VDD B 0.45014f
+C15 sky130_fd_pr__pfet_01v8_VJT448_0/G XM6/D 0.08024f
+C16 A XM2/D 0.28011f
+C17 sky130_fd_pr__pfet_01v8_VJT448_0/G B 0.0126f
+C18 Y A 0.00992f
+C19 XM6/D A 0.84735f
+C20 sky130_fd_pr__pfet_01v8_VJT448_0/G VDD 0.13574f
+C21 A B 0.9317f
+C22 m1_1984_n1142# GND 0.00607f $ **FLOATING
+C23 A GND 3.20188f
+C24 sky130_fd_pr__pfet_01v8_VJT448_0/G GND 0.03001f
+C25 Y GND 0.94217f
+C26 B GND 1.83405f
+C27 XM6/D GND 1.83516f
+C28 VDD GND 2.76262f
+C29 XM2/D GND 0.27345f
+.ends
+
